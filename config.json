@@ -1,0 +1,7 @@
+{
+ "username":"mukesh-03-code","name":"Mukesh","role":"Cybersecurity enthusiast building phishing detectors","location":"Tamil Nadu, India",
+ "about":[["Document my security projects on GitHub","Oct 30, 2026"],["Map honeypot commands to MITRE ATT&CK","Oct 08, 2026"],["Flag suspicious links and emails with machine learning","Oct 08, 2026"],["Build a smart bed that alerts caregivers to falls","Nov 27, 2025"]],
+ "stack":["Python","C++","Scikit-learn","Ubuntu","Git","GitHub","SSH","HTTP"],
+ "projects":[["phishing_detector","Combines two machine learning models to identify suspicious URLs and emails.","Python","NLP · scikit-learn"],["honeypot","Maps commands observed in SSH, Telnet and HTTP decoys to MITRE ATT&CK.","Python","Decoys · Threat analysis"],["smart-care-bed-system","Uses movement sensors to detect falls and notify caregivers.","C++","Sensors · IoT"],["mukesh-03-code","Turns GitHub activity into the animated cards on this profile.","JavaScript","SVG · GitHub Actions"]],
+ "links":{"GitHub":"https://github.com/mukesh-03-code","LinkedIn":"https://www.linkedin.com/in/mukesh-balamurugan","Instagram":"","Email":""}
+}
